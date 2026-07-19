@@ -87,4 +87,4 @@ LinkedIn:
 (www.linkedin.com/in/hafiz-muhammad-ali-h-38416b282)
 
 GitHub:
-(Add your GitHub profile)
+(https://github.com/hafizalihaider)
